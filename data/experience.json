@@ -1,0 +1,70 @@
+[
+  {
+    "id": "exp_3",
+    "year": "Feb 2026",
+    "role": "Product Activation - CNY Shoot - Kit Bundle",
+    "org": "Wonderbrew",
+    "detail": "Product Activation - CNY Shoot - Kit Bundle - Wonderbrew",
+    "photo": "assets/img/4704fb53-8e33-46f7-8f42-c302471b02cb.JPG",
+    "photos": [
+      "assets/img/4704fb53-8e33-46f7-8f42-c302471b02cb.JPG",
+      "assets/img/b095f7b2-6ab8-46a4-9d4a-b1855ba57960.JPG",
+      "assets/img/eef541cd-2962-49f2-a3c7-6a68b911048e.JPG"
+    ]
+  },
+  {
+    "id": "exp_4",
+    "year": "Dec 2025",
+    "role": "Tatler Gala Night",
+    "org": "Tatler X Beauty Co",
+    "detail": "DOP - Directing the shoot with my team.",
+    "photo": "assets/img/IMG_1919.jpg",
+    "photos": [
+      "assets/img/IMG_1919.jpg",
+      "assets/img/IMG_1957.jpg",
+      "assets/img/IMG_1998.jpg"
+    ],
+    "video_url": "https://www.instagram.com/reel/DRq39kUkYHw/"
+  },
+  {
+    "id": "exp_1",
+    "year": "Nov 2025",
+    "role": "DOP of Product Activation",
+    "org": "Amani",
+    "detail": "DOP of Product Activation - Amani",
+    "photo": "assets/img/DSC00407.JPG",
+    "photos": [
+      "assets/img/DSC00407.JPG",
+      "assets/img/DSC00569.JPG",
+      "assets/img/DSC00485.JPG"
+    ],
+    "video_url": "https://www.instagram.com/reel/DSFKOffE4l4/"
+  },
+  {
+    "id": "exp_5",
+    "year": "Oct 2025",
+    "role": "Transform 2026 - Testimonial Video",
+    "org": "SRKK GROUP",
+    "detail": "Directed a small interview with my team.",
+    "photo": "assets/img/IMG_3599.PNG",
+    "photos": [
+      "assets/img/IMG_3599.PNG",
+      "assets/img/IMG_3600.PNG",
+      "assets/img/IMG_3601.PNG"
+    ]
+  },
+  {
+    "id": "exp_2",
+    "year": "Sep 2025",
+    "role": "Product Activation",
+    "org": "Hyrox - Amani",
+    "detail": "Product Activation - Hyrox - Amani",
+    "photo": "assets/img/IMG_4367.jpg",
+    "photos": [
+      "assets/img/IMG_4367.jpg",
+      "assets/img/DSC00222.JPG",
+      "assets/img/DSC00286.JPG"
+    ],
+    "video_url": "https://www.instagram.com/reel/DSCk5f0k6-R/"
+  }
+]

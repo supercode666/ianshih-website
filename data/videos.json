@@ -1,0 +1,46 @@
+[
+  {
+    "id": "v_tatler_1",
+    "title": "Tatler Gala Night - Teaser Video",
+    "type": "Fashion / Event Teaser",
+    "year": "Dec 2025",
+    "thumb": "assets/img/tatler_teaser_thumb.jpg",
+    "duration": "Reel",
+    "desc": "Tatler Gala Night Teaser Video - Tatler X Beauty Co",
+    "youtube_url": "https://www.instagram.com/reel/DRq39kUkYHw/",
+    "youtube_id": "DRq39kUkYHw"
+  },
+  {
+    "id": "v_amani_nov",
+    "title": "DOP of Product Activation - Amani",
+    "type": "Product Activation",
+    "year": "Nov 2025",
+    "thumb": "assets/img/DSC00407.JPG",
+    "duration": "Reel",
+    "desc": "Product Activation Commercial Shoot - Amani",
+    "youtube_url": "https://www.instagram.com/reel/DSFKOffE4l4/",
+    "youtube_id": "DSFKOffE4l4"
+  },
+  {
+    "id": "v_amani_hyrox",
+    "title": "Hyrox Amani - Product Activation",
+    "type": "Commercial / Event",
+    "year": "Sep 2025",
+    "thumb": "assets/img/IMG_4367.jpg",
+    "duration": "Reel",
+    "desc": "Product Activation - Hyrox - Amani",
+    "youtube_url": "https://www.instagram.com/reel/DSCk5f0k6-R/",
+    "youtube_id": "DSCk5f0k6-R"
+  },
+  {
+    "id": "v_1786557688_606",
+    "title": "Testimonial Interview",
+    "type": "Corporate Video",
+    "year": "Oct 2025",
+    "thumb": "https://img.youtube.com/vi/KY4lsKoxXMk/hqdefault.jpg",
+    "duration": "1:45",
+    "desc": "Testimonial Interview for SRKK Transform 2026",
+    "youtube_url": "https://www.youtube.com/watch?v=KY4lsKoxXMk",
+    "youtube_id": "KY4lsKoxXMk"
+  }
+]

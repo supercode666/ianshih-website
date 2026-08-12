@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php generate_placeholders.php)",
+      "Bash(/Applications/XAMPP/xamppfiles/bin/php -l /Applications/XAMPP/xamppfiles/htdocs/other/ianshih.website/index.php)",
+      "Bash(/Applications/XAMPP/xamppfiles/bin/php /Applications/XAMPP/xamppfiles/htdocs/other/ianshih.website/genz/generate_placeholders.php)",
+      "Bash(/Applications/XAMPP/xamppfiles/bin/php -l /Applications/XAMPP/xamppfiles/htdocs/other/ianshih.website/genz/index.php)",
+      "Bash(mysql -u root eco_digital_market_production)",
+      "Bash(find /Applications -name mysql -type f 2>/dev/null | head -5)",
+      "Bash(/Applications/XAMPP/xamppfiles/bin/mysql -u root eco_digital_market_production)",
+      "Bash(/Applications/XAMPP/xamppfiles/bin/mysql -u root eco_digital_market_production -e \"SELECT COUNT\\(*\\) as platform_count FROM account_platform_types;\")",
+      "Bash(sed -i 's|href=\"subscriptions?family=1\"|href=\"family-accounts\"|g' *.html)",
+      "Bash(sed -i 's|href=\"#\" class=\"sidebar-link\" onclick=\"openFamilyAccountsModal\\(\\); return false;\"|href=\"family-accounts\" class=\"sidebar-link\"|g' *.html)",
+      "Bash(sed -n '705,710p' accounts.html)",
+      "Bash(sed -n '370,372p' subscriptions.html)"
+    ]
+  }
+}

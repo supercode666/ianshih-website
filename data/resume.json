@@ -1,0 +1,22 @@
+[
+  {
+    "id": "res_1",
+    "company": "Blackout Studio",
+    "period": "April 2023 — Present",
+    "role": "DOP & Main Photographer",
+    "bullets": [
+      "DOP",
+      "Main Photographer"
+    ]
+  },
+  {
+    "id": "res_2",
+    "company": "Scrumptious Studio",
+    "period": "Jan 2021 — Mar 2023",
+    "role": "Videographer",
+    "bullets": [
+      "Main videographer of the team",
+      "Handles shoot and edit of events and wedding videos."
+    ]
+  }
+]

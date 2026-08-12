@@ -1,0 +1,42 @@
+[
+    {
+        "key": "portrait",
+        "name": "Portrait",
+        "prefix": "b"
+    },
+    {
+        "key": "event",
+        "name": "Event",
+        "prefix": "p"
+    },
+    {
+        "key": "wedding",
+        "name": "Wedding",
+        "prefix": "l"
+    },
+    {
+        "key": "graduation",
+        "name": "Graduation",
+        "prefix": "u"
+    },
+    {
+        "key": "product",
+        "name": "Product",
+        "prefix": "z"
+    },
+    {
+        "key": "fashion",
+        "name": "Fashion",
+        "prefix": "f"
+    },
+    {
+        "key": "kol",
+        "name": "KOL",
+        "prefix": "k"
+    },
+    {
+        "key": "landscape",
+        "name": "Landscape",
+        "prefix": "r"
+    }
+]
