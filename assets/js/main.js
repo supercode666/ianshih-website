@@ -14,7 +14,7 @@
 
     // ── Mobile nav ────────────────────────────────────────────────
     const toggle = document.querySelector('.nav-toggle');
-    const nav    = document.querySelector('nav');
+    const nav = document.querySelector('nav');
     if (toggle && nav) {
         toggle.addEventListener('click', () => {
             const open = nav.classList.toggle('open');
@@ -36,7 +36,7 @@
     function loadSingleImage(img) {
         if (!img) return;
         const realSrc = img.dataset.src;
-        
+
         const markLoaded = () => {
             img.classList.add('is-loaded');
             const parent = img.closest('.grid-item');
@@ -111,7 +111,7 @@
 
     // ── Portfolio filter ──────────────────────────────────────────
     const filters = document.querySelectorAll('.filter-btn');
-    const items   = document.querySelectorAll('.grid-item');
+    const items = document.querySelectorAll('.grid-item');
     const gridContainer = document.querySelector('.portfolio-grid');
 
     if (filters.length && items.length && gridContainer) {
@@ -139,15 +139,15 @@
     }
 
     // ── Lightbox ──────────────────────────────────────────────────
-    const lb      = document.getElementById('lightbox');
-    const lbImg   = document.getElementById('lb-img');
-    const lbCap   = document.getElementById('lb-caption');
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lb-img');
+    const lbCap = document.getElementById('lb-caption');
     const lbClose = lb?.querySelector('.lb-close');
-    const lbPrev  = lb?.querySelector('.lb-prev');
-    const lbNext  = lb?.querySelector('.lb-next');
+    const lbPrev = lb?.querySelector('.lb-prev');
+    const lbNext = lb?.querySelector('.lb-next');
 
     let allImages = [];
-    let current   = 0;
+    let current = 0;
 
     function buildImageList() {
         const figures = document.querySelectorAll('.grid-item:not(.hidden), .featured-item');
@@ -193,8 +193,8 @@
     });
 
     if (lbClose) lbClose.addEventListener('click', closeLightbox);
-    if (lbPrev)  lbPrev.addEventListener('click', () => show(current - 1));
-    if (lbNext)  lbNext.addEventListener('click', () => show(current + 1));
+    if (lbPrev) lbPrev.addEventListener('click', () => show(current - 1));
+    if (lbNext) lbNext.addEventListener('click', () => show(current + 1));
 
     if (lb) {
         lb.addEventListener('click', e => { if (e.target === lb) closeLightbox(); });
@@ -202,15 +202,15 @@
 
     document.addEventListener('keydown', e => {
         if (!lb?.classList.contains('open')) return;
-        if (e.key === 'Escape')      closeLightbox();
-        if (e.key === 'ArrowLeft')   show(current - 1);
-        if (e.key === 'ArrowRight')  show(current + 1);
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') show(current - 1);
+        if (e.key === 'ArrowRight') show(current + 1);
     });
 
     // ── YouTube Video Modal ───────────────────────────────────────
     const vmContainer = document.getElementById('vm-iframe-container');
-    const vmModal     = document.getElementById('video-modal');
-    const vmClose     = document.getElementById('vm-close');
+    const vmModal = document.getElementById('video-modal');
+    const vmClose = document.getElementById('vm-close');
 
     function parseYouTubeId(url) {
         if (!url) return '';
@@ -264,15 +264,17 @@
         });
     });
 
-    document.querySelectorAll('.open-exp-video').forEach(btn => {
-        btn.addEventListener('click', e => {
+    // Delegate clicks for experience reel video buttons (.btn-exp-video)
+    document.addEventListener('click', e => {
+        const btn = e.target.closest('.btn-exp-video, .open-exp-video');
+        if (btn) {
             e.preventDefault();
             e.stopPropagation();
-            const url = btn.dataset.videoUrl;
-            if (url) {
-                openVideoModal(url, url, true);
+            const videoUrl = btn.dataset.videoUrl || btn.dataset.youtubeUrl || btn.dataset.youtubeId || '';
+            if (videoUrl) {
+                openVideoModal('', videoUrl, true);
             }
-        });
+        }
     });
 
     if (vmClose) vmClose.addEventListener('click', closeVideoModal);
@@ -293,7 +295,7 @@
 
     carousels.forEach(carousel => {
         const slides = carousel.querySelectorAll('.exp-slide');
-        const dots   = carousel.querySelectorAll('.carousel-dots .dot');
+        const dots = carousel.querySelectorAll('.carousel-dots .dot');
         if (slides.length <= 1) return;
 
         let currentIndex = 0;

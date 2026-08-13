@@ -120,77 +120,35 @@ $meta = [
 <main>
 <?php if ($page === 'home'): ?>
 
-<!-- ═══ HERO ═══ -->
-<section class="hero">
+<!-- ═══ SIMPLE HERO MAIN PAGE ═══ -->
+<section class="hero hero-split">
     <div class="hero-bg" style="background-image:url('assets/img/hero.jpg')"></div>
     <div class="hero-overlay"></div>
-    <div class="hero-content">
-        <p class="hero-sub">Photographer &amp; Filmmaker</p>
-        <h1>IAN SHIH<br><em></em></h1>
-        <p class="hero-tagline">Photo, Video and Directing are my passion and dream.</p>
+    
+    <div class="hero-split-container">
+        <!-- Left Column: Name & Tagline -->
+        <div class="hero-col-left">
+            <p class="hero-sub">Photographer &amp; Filmmaker</p>
+            <h1>IAN SHIH</h1>
+            <p class="hero-tagline">Welcome to my Portfolio.</p>
+        </div>
+
+        <!-- Right Column: 3 Action Buttons -->
+        <div class="hero-col-right">
+            <a href="?page=photography" class="hero-btn">
+                <span class="btn-text">Photography Portfolio</span>
+                <span class="btn-arrow">&rarr;</span>
+            </a>
+            <a href="?page=video" class="hero-btn">
+                <span class="btn-text">Videography Portfolio</span>
+                <span class="btn-arrow">&rarr;</span>
+            </a>
+            <a href="?page=experience" class="hero-btn">
+                <span class="btn-text">View Ian's Experience</span>
+                <span class="btn-arrow">&rarr;</span>
+            </a>
+        </div>
     </div>
-    <div class="hero-scroll">scroll</div>
-</section>
-
-<!-- ═══ THREE PILLARS ═══ -->
-<section class="pillars">
-    <a href="?page=photography" class="pillar">
-        <div class="pillar-img">
-            <img src="assets/img/p3.jpg" alt="Photography" loading="lazy" width="800" height="1000">
-        </div>
-        <div class="pillar-body">
-            <span class="section-label">01</span>
-            <h2>Photography</h2>
-            <p>Portrait, landscape, and urban work across Asia and Europe. Every frame built on patience, light, and negative space.</p>
-            <span class="pillar-link">View gallery &rarr;</span>
-        </div>
-    </a>
-
-    <?php 
-    $homeVideoThumb = !empty($videos[0]['thumb']) ? $videos[0]['thumb'] : 'assets/img/v1.jpg';
-    $homeVideoFile  = basename($homeVideoThumb);
-    $homeVideoBlur  = $blurData[$homeVideoFile] ?? '';
-    ?>
-    <a href="?page=video" class="pillar pillar--reverse">
-        <div class="pillar-img grid-item">
-            <div class="blur-placeholder" style="background-image: url('<?= $homeVideoBlur ?>')"></div>
-            <img src="<?= htmlspecialchars($homeVideoThumb) ?>" alt="Video Work" class="blur-img is-loaded" loading="lazy" width="800" height="1000">
-        </div>
-        <div class="pillar-body">
-            <span class="section-label">02</span>
-            <h2>Video Work</h2>
-            <p>Short films, brand campaigns, documentaries, and music videos. Moving images that carry weight.</p>
-            <span class="pillar-link">Watch reels &rarr;</span>
-        </div>
-    </a>
-
-    <a href="?page=experience" class="pillar">
-        <div class="pillar-img">
-            <img src="assets/img/about.jpg" alt="Experience" loading="lazy" width="800" height="1000">
-        </div>
-        <div class="pillar-body">
-            <span class="section-label">03</span>
-            <h2>Experience</h2>
-            <p>A decade in visual storytelling &mdash; from editorial teams to independent practice, across three continents.</p>
-            <span class="pillar-link">Read more &rarr;</span>
-        </div>
-    </a>
-</section>
-
-<!-- ═══ STATS ═══ -->
-<section class="home-stats">
-    <div class="stat"><strong>10+</strong><span>Years</span></div>
-    <div class="stat"><strong>3</strong><span>Continents</span></div>
-    <div class="stat"><strong>200+</strong><span>Projects</span></div>
-    <div class="stat"><strong>50+</strong><span>Brand clients</span></div>
-</section>
-
-<!-- ═══ CTA ═══ -->
-<section class="statement">
-    <blockquote>
-        "Photography is the pause<br>between what is and what remains."
-    </blockquote>
-    <a href="?page=contact" class="btn" style="margin-top:2.5rem">Get in Touch</a>
 </section>
 
 <?php elseif ($page === 'photography'): ?>

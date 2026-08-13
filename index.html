@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Photography, video work, and a decade of visual storytelling.">
+<title>Ian Shih — Photographer &amp; Filmmaker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&family=Playfair+Display:ital,wght@0,400;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=1">
+</head>
+<body class="page-home">
+
+<header>
+    <a href="?page=home" class="logo">IAN SHIH</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span>
+    </button>
+    <nav>
+        <a href="?page=home" class="active">Home</a>
+        <a href="?page=photography" >Photography</a>
+        <a href="?page=video" >Video</a>
+        <a href="?page=experience" >Experience</a>
+        <a href="?page=contact" >Contact</a>
+    </nav>
+</header>
+
+<main>
+<div id="page-sec-home" class="page-section" style="display: block;">
+
+
+<!-- ═══ SIMPLE HERO MAIN PAGE ═══ -->
+<section class="hero hero-split">
+    <div class="hero-bg" style="background-image:url('assets/img/hero.jpg')"></div>
+    <div class="hero-overlay"></div>
+    
+    <div class="hero-split-container">
+        <!-- Left Column: Name & Tagline -->
+        <div class="hero-col-left">
+            <p class="hero-sub">Photographer &amp; Filmmaker</p>
+            <h1>IAN SHIH</h1>
+            <p class="hero-tagline">Welcome to my Portfolio.</p>
+        </div>
+
+        <!-- Right Column: 3 Action Buttons -->
+        <div class="hero-col-right">
+            <a href="?page=photography" class="hero-btn">
+                <span class="btn-text">Photography Portfolio</span>
+                <span class="btn-arrow">&rarr;</span>
+            </a>
+            <a href="?page=video" class="hero-btn">
+                <span class="btn-text">Videography Portfolio</span>
+                <span class="btn-arrow">&rarr;</span>
+            </a>
+            <a href="?page=experience" class="hero-btn">
+                <span class="btn-text">View Ian's Experience</span>
+                <span class="btn-arrow">&rarr;</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+
+</div>
+<div id="page-sec-photography" class="page-section" style="display: none;">
+
+
+<!-- ═══ PHOTOGRAPHY ═══ -->
+<section class="portfolio-hero">
+    <h1>Photography</h1>
+</section>
+
+<section class="portfolio-filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="portrait">Portrait</button>
+        <button class="filter-btn" data-filter="event">Event</button>
+        <button class="filter-btn" data-filter="wedding">Wedding</button>
+        <button class="filter-btn" data-filter="graduation">Graduation</button>
+        <button class="filter-btn" data-filter="product">Product</button>
+        <button class="filter-btn" data-filter="fashion">Fashion</button>
+        <button class="filter-btn" data-filter="kol">KOL</button>
+        <button class="filter-btn" data-filter="landscape">Landscape</button>
+    </section>
+
+
+<section class="portfolio-grid">
+            <figure class="grid-item" data-category="event">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgADQAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AyVtncn2pVgdM7+B6100NlCeStJe2UTREYxSsBzDQSE5XJFFawiCDaDwKKVgP/9k=')"></div>
+        <img src="assets/img/p3.jpg"             alt="Quiet moment"
+             class="blur-img "
+             fetchpriority="high"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Quiet moment</span>
+            <span class="fig-cat">Event</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="portrait">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A5WnIMnmm1LAuST6UARuMMRRQxyxNFACVJC21qjpVOCKABvvGihvvUUAf/9k=')"></div>
+        <img src="assets/img/b5.jpg"             alt="Abdul - Boudoir"
+             class="blur-img "
+                          width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Abdul - Boudoir</span>
+            <span class="fig-cat">Portrait</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="kol">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AuxrdxxZYZUCljdQPMxtJpDfn7OcnIxVWG8EymNV5FYSsbQpylFyWyLDXDZ4zRVCS5ZHKkdKKXKjLmNCYbFCeUMHrinx2sVqBIgzmno5brUd0G2fK2MVvyjU2lyoeYrZ/mZRk0VTjLMuSeaKqxB//2Q==')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AuxrdxxZYZUCljdQPMxtJpDfn7OcnIxVWG8EymNV5FYSsbQpylFyWyLDXDZ4zRVCS5ZHKkdKKXKjLmNCYbFCeUMHrinx2sVqBIgzmno5brUd0G2fK2MVvyjU2lyoeYrZ/mZRk0VTjLMuSeaKqxB//2Q==" data-src="assets/img/k2.jpg"             alt="Kit X Wonderbrew CNY Shoot"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Kit X Wonderbrew CNY Shoot</span>
+            <span class="fig-cat">Kol</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="wedding">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A0ry3AhIrEnjVk246V0xCToRnmsubT9jMynOai6NeUwHtm3cdKK02hYHpRTuTZmo+QSVODVcXDb/mbFL5pL1Qv22kYqXG5cZ2LT3kYYjrRWMZzmijkD2jP//Z')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A0ry3AhIrEnjVk246V0xCToRnmsubT9jMynOai6NeUwHtm3cdKK02hYHpRTuTZmo+QSVODVcXDb/mbFL5pL1Qv22kYqXG5cZ2LT3kYYjrRWMZzmijkD2jP//Z" data-src="assets/img/l1.jpg"             alt="Mountain at dusk"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Mountain at dusk</span>
+            <span class="fig-cat">Wedding</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="wedding">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A6aPBGQaeeBzXNxag8EYV2wxq7PqAktgsbjf3o5h8pYuLrZKQDxRWYN5GW5PrRUczNeWJhalcM8gGMAUWTlnxk1DvMyZcVF5zRSgLxVXuS9Hc6eG5RIwpHNFZ6NuRSfSinoaWP//Z')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A6aPBGQaeeBzXNxag8EYV2wxq7PqAktgsbjf3o5h8pYuLrZKQDxRWYN5GW5PrRUczNeWJhalcM8gGMAUWTlnxk1DvMyZcVF5zRSgLxVXuS9Hc6eG5RIwpHNFZ6NuRSfSinoaWP//Z" data-src="assets/img/l2.jpg"             alt="Coastal fog"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Coastal fog</span>
+            <span class="fig-cat">Wedding</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="event">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AxLCxW4bJ4A711Mfh+3MAdnOMVzSzCG2SNG+djXSW085skiJ5IpDsZ82m2wkIDHFFbUWmxOgZ2yx96KYjh7GaH7QDMMgdK3p7otLGts3ykYrkh61t6Gxd8Giw7mtH9uRdoJxRWnHMVQDFFFguf//Z')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AxLCxW4bJ4A711Mfh+3MAdnOMVzSzCG2SNG+djXSW085skiJ5IpDsZ82m2wkIDHFFbUWmxOgZ2yx96KYjh7GaH7QDMMgdK3p7otLGts3ykYrkh61t6Gxd8Giw7mtH9uRdoJxRWnHMVQDFFFguf//Z" data-src="assets/img/p7.jpg"             alt="AMANI - System Reset Event"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">AMANI - System Reset Event</span>
+            <span class="fig-cat">Event</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="wedding">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A5oMQORxULOQ3HSrUMbTsqY49afc2DRLu6rURVmdNaXMtCgXNFOMZzRVnMdPo6xCDEijJ71fubCCa0YI4z1rN0s5Q5q+tv+5Zg5qWWnoctNE0crKexoqe7cC4YEZop3Jsf//Z')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A5oMQORxULOQ3HSrUMbTsqY49afc2DRLu6rURVmdNaXMtCgXNFOMZzRVnMdPo6xCDEijJ71fubCCa0YI4z1rN0s5Q5q+tv+5Zg5qWWnoctNE0crKexoqe7cC4YEZop3Jsf//Z" data-src="assets/img/l3.jpg"             alt="Desert silence"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Desert silence</span>
+            <span class="fig-cat">Wedding</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="portrait">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AmuLXzD+8qjfWqW8O5BzVSTUpt33qa928ylWbNAE8V0RGAaKogkUUARSDDHNLCQCc1dv7dUk4qkqZfFAE6rkZorSt7VfKWigD/9k=')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AmuLXzD+8qjfWqW8O5BzVSTUpt33qa928ylWbNAE8V0RGAaKogkUUARSDDHNLCQCc1dv7dUk4qkqZfFAE6rkZorSt7VfKWigD/9k=" data-src="assets/img/b4.jpg"             alt="Shila"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Shila</span>
+            <span class="fig-cat">Portrait</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="graduation">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8Ao2UGbY7qvzwqtqrH0qpbMzggdKuyAtb7HYdOK573N7WOcmdfMOKKsyad85+YUVfMieVjrC98leeaW5vTIxINZCyEUvmGq5Sblh7l9x+Y0VTLHNFOyFdn/9k=')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8Ao2UGbY7qvzwqtqrH0qpbMzggdKuyAtb7HYdOK573N7WOcmdfMOKKsyad85+YUVfMieVjrC98leeaW5vTIxINZCyEUvmGq5Sblh7l9x+Y0VTLHNFOyFdn/9k=" data-src="assets/img/u2.jpg"             alt="Neon rain"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Neon rain</span>
+            <span class="fig-cat">Graduation</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="event">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgADQAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A6lbZVFYup2TzXGY+cVNY6hLPbh2xk1Dc3cikkdaUnoCRnmyugcbKKry6pciQ4eilcLH/2Q==')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgADQAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A6lbZVFYup2TzXGY+cVNY6hLPbh2xk1Dc3cikkdaUnoCRnmyugcbKKry6pciQ4eilcLH/2Q==" data-src="assets/img/p8.jpg"             alt="Corporate Event"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Corporate Event</span>
+            <span class="fig-cat">Event</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="event">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8Ay7OTMJ8080xJFhmZjyDUUCZIUHNSTRYHA5rFpX0OhXsTnUIwelFMW3jKjIoqLIq7I4JFOBkBvWpZJ/LBRgGz3rPiT5gM1cSMbyGOciq2C90KokddyDIoqWOfyV2KOBRSJsf/2Q==')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8Ay7OTMJ8080xJFhmZjyDUUCZIUHNSTRYHA5rFpX0OhXsTnUIwelFMW3jKjIoqLIq7I4JFOBkBvWpZJ/LBRgGz3rPiT5gM1cSMbyGOciq2C90KokddyDIoqWOfyV2KOBRSJsf/2Q==" data-src="assets/img/p4.jpg"             alt="Amani - Floating Reset"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Amani - Floating Reset</span>
+            <span class="fig-cat">Event</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="portrait">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A44Z6VNBatK2M8UkMPmH2q8EW1YnsRSGZ0ibHK+lFK/zOT60UCNCRo4Y4wnQ9TVO6nMjdcgVEXJGKaaBjgTjpRSBsCigR/9k=')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A44Z6VNBatK2M8UkMPmH2q8EW1YnsRSGZ0ibHK+lFK/zOT60UCNCRo4Y4wnQ9TVO6nMjdcgVEXJGKaaBjgTjpRSBsCigR/9k=" data-src="assets/img/b3.jpg"             alt="Quiet moment"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Quiet moment</span>
+            <span class="fig-cat">Portrait</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="wedding">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHQAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8ArGNwMkHFNkykRYda2PLaaPGAKo39uyQHitpSVjmhTfMrHPPlmJPWipGjbdyDRXMegdBJelIfkPIq5YZurdWk5z2rm2cs6qTxWvZStHtVTxSbM0zQk0yN33YFFT+a1FAXP//Z')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHQAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8ArGNwMkHFNkykRYda2PLaaPGAKo39uyQHitpSVjmhTfMrHPPlmJPWipGjbdyDRXMegdBJelIfkPIq5YZurdWk5z2rm2cs6qTxWvZStHtVTxSbM0zQk0yN33YFFT+a1FAXP//Z" data-src="assets/img/l4.jpg"             alt="Darell and Jaycee"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Darell and Jaycee</span>
+            <span class="fig-cat">Wedding</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="kol">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8Ap6LOVcRt0NdIkIZhisCxsfJcyZyBWpBq9uoJdsFO1EZNEcpp/Z/aisV/EiljtPFFPnFZESyOUISqk2n+bliMZ64p9vMSvSpzMcUrFXMo6YoP3zRV9nyelFPlQrn/2Q==')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8Ap6LOVcRt0NdIkIZhisCxsfJcyZyBWpBq9uoJdsFO1EZNEcpp/Z/aisV/EiljtPFFPnFZESyOUISqk2n+bliMZ64p9vMSvSpzMcUrFXMo6YoP3zRV9nyelFPlQrn/2Q==" data-src="assets/img/k1.jpg"             alt="ALO - Kit Fitness"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">ALO - Kit Fitness</span>
+            <span class="fig-cat">Kol</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="event">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AxIolV8L0xUhjGDVeykaUlQOcVOoK5L5rNmiKTvhiMUU+YfvDjpRVXYh+nyGBwxwc1fuJ0MRwo5rJgPyZ9KndiUFKw7kTHnrRTSeaKYj/2Q==')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AxIolV8L0xUhjGDVeykaUlQOcVOoK5L5rNmiKTvhiMUU+YfvDjpRVXYh+nyGBwxwc1fuJ0MRwo5rJgPyZ9KndiUFKw7kTHnrRTSeaKYj/2Q==" data-src="assets/img/p6.jpg"             alt="AMANI - System Reset Event"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">AMANI - System Reset Event</span>
+            <span class="fig-cat">Event</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="wedding">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAIAAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AgtrN/MGK244XWPkVVsz+9Favm4yMdKGBnNbZPQ0VqJhlBIopAZdiUeQVpS2+9DtOCa5GyvmhlBJ4rqLbUo5UHPNNoCaKF1jAY80U/wA9T3opAf/Z')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAIAAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AgtrN/MGK244XWPkVVsz+9Favm4yMdKGBnNbZPQ0VqJhlBIopAZdiUeQVpS2+9DtOCa5GyvmhlBJ4rqLbUo5UHPNNoCaKF1jAY80U/wA9T3opAf/Z" data-src="assets/img/l6.jpg"             alt="Darell and Jaycee"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Darell and Jaycee</span>
+            <span class="fig-cat">Wedding</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="product">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAGQAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8Aw7W0V5wjcZqxd6cysBGuae0bACSNuamW4lVlJOcdaxu27rYLaFZNJmZQShorX/tSQAALx9KK0uiSBYo0GBUMMPlyszHcDUjdaBWNyrk/7r0oqvRRYR//2Q==')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAGQAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8Aw7W0V5wjcZqxd6cysBGuae0bACSNuamW4lVlJOcdaxu27rYLaFZNJmZQShorX/tSQAALx9KK0uiSBYo0GBUMMPlyszHcDUjdaBWNyrk/7r0oqvRRYR//2Q==" data-src="assets/img/z1.jpg"             alt="Empty streets"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Empty streets</span>
+            <span class="fig-cat">Product</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="event">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8ApRysrHbzmrcU6CPDLgmpxpvkfMXqOaFSuM9aytYaTewx58N8q8UVUe4VGK88UU+Vj5vM3bs7gHJ2qOtZsl6m7C84qnqVzKISN5qTRY1aBnkG4n1q5abjh5GnHDayoHKjJoqBj5bbV4FFUmQ1qf/Z')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8ApRysrHbzmrcU6CPDLgmpxpvkfMXqOaFSuM9aytYaTewx58N8q8UVUe4VGK88UU+Vj5vM3bs7gHJ2qOtZsl6m7C84qnqVzKISN5qTRY1aBnkG4n1q5abjh5GnHDayoHKjJoqBj5bbV4FFUmQ1qf/Z" data-src="assets/img/p2.jpg"             alt="Morning light"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Morning light</span>
+            <span class="fig-cat">Event</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="product">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AmjaptodcNVOM45FWRKqjJNUbtDDZ5PB4opDfKDgCimZcsTO+1BB1qNrkv1OBWaHJOSakVyx9qSCdRvYt+d6UVBuopmR//9k=')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AmjaptodcNVOM45FWRKqjJNUbtDDZ5PB4opDfKDgCimZcsTO+1BB1qNrkv1OBWaHJOSakVyx9qSCdRvYt+d6UVBuopmR//9k=" data-src="assets/img/z2.jpg"             alt="Neon rain"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Neon rain</span>
+            <span class="fig-cat">Product</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="graduation">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A55IW9Kftde1PWWPy8huanjCMgLHJq+VEudjPYnPSirbRJu6GilyoOdFB7dgMqeKsWsrIQG6VWErHjNTIM9aG4oS55bF43EeaKq4HpRS9ouxfsan8x//Z')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A55IW9Kftde1PWWPy8huanjCMgLHJq+VEudjPYnPSirbRJu6GilyoOdFB7dgMqeKsWsrIQG6VWErHjNTIM9aG4oS55bF43EeaKq4HpRS9ouxfsan8x//Z" data-src="assets/img/u3.jpg"             alt="Geometry"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Geometry</span>
+            <span class="fig-cat">Graduation</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="wedding">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A3PMV5N6HgVYRy3PUVy6SXUa7BnB71biuZYoSqsd3vU8yK5H0NtpMNRXNNq8oOG60U7oOVmnEVMQ4HNRiFBNljx6UiHGKktxulYGoLInhgLElBRV3yEPaiptIu8T/2Q==')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A3PMV5N6HgVYRy3PUVy6SXUa7BnB71biuZYoSqsd3vU8yK5H0NtpMNRXNNq8oOG60U7oOVmnEVMQ4HNRiFBNljx6UiHGKktxulYGoLInhgLElBRV3yEPaiptIu8T/2Q==" data-src="assets/img/l8.jpg"             alt="Austin and Wife"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Austin and Wife</span>
+            <span class="fig-cat">Wedding</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="landscape">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A56OMMcZqSS3KdagQ7TkGpprhplAJ6Vyu9z1lXp21REVFFNx70VRn7aHYr+dS+b71BRW3Kjz+Zk/m0VBRRyoOZn//2Q==')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A56OMMcZqSS3KdagQ7TkGpprhplAJ6Vyu9z1lXp21REVFFNx70VRn7aHYr+dS+b71BRW3Kjz+Zk/m0VBRRyoOZn//2Q==" data-src="assets/img/r1.jpg"             alt="Sunset KLCC"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Sunset KLCC</span>
+            <span class="fig-cat">Landscape</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="event">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A5ovwMGn+UWTcOlOFuMkjkU5IyuQXwKzuXYqmPJoq8sSsM7hRRzD5SKGXbCVaoye5PFR+ZuHNIBkkZp2BsccZ4Y0VCwOetFOxNz//2Q==')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A5ovwMGn+UWTcOlOFuMkjkU5IyuQXwKzuXYqmPJoq8sSsM7hRRzD5SKGXbCVaoye5PFR+ZuHNIBkkZp2BsccZ4Y0VCwOetFOxNz//2Q==" data-src="assets/img/p5.jpg"             alt="AMANI - System Reset Event"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">AMANI - System Reset Event</span>
+            <span class="fig-cat">Event</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="graduation">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A6JGQ/dIp2Mtk1xMN9cQkHcav22uzb8H5vaqUjOx1WaKyF1ZyOYjmii6AwrlFdCFGDVG2R4rlWI4zUiyse9O3mo5izdSdNo6UVg+Y3qaKOcR//9k=')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A6JGQ/dIp2Mtk1xMN9cQkHcav22uzb8H5vaqUjOx1WaKyF1ZyOYjmii6AwrlFdCFGDVG2R4rlWI4zUiyse9O3mo5izdSdNo6UVg+Y3qaKOcR//9k=" data-src="assets/img/u1.jpg"             alt="Empty streets"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Empty streets</span>
+            <span class="fig-cat">Graduation</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="wedding">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAGwAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8An024S3TaDTmvykrNkc1lJ7UyYkNTsBptqBJzkUVjFzmiiwrk0Mu3mo5JNzEmoATRVCuBbmim0UCP/9k=')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAGwAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8An024S3TaDTmvykrNkc1lJ7UyYkNTsBptqBJzkUVjFzmiiwrk0Mu3mo5JNzEmoATRVCuBbmim0UCP/9k=" data-src="assets/img/l5.jpg"             alt="The Ring"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">The Ring</span>
+            <span class="fig-cat">Wedding</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="event">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AsrrbjtStrUmQcdKx7aQyR7wKsJLxgqDmrsmezGnRsmkaya8xXkc0VjMw3cYFFFkV9XpditbRvACmQeKrm7cMQe1QRXD78knNLIQwPGCahXR5kMQ47FlZd4yaKpruAxmijmOj64+x/9k=')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AsrrbjtStrUmQcdKx7aQyR7wKsJLxgqDmrsmezGnRsmkaya8xXkc0VjMw3cYFFFkV9XpditbRvACmQeKrm7cMQe1QRXD78knNLIQwPGCahXR5kMQ47FlZd4yaKpruAxmijmOj64+x/9k=" data-src="assets/img/p1.jpg"             alt="Wellness Event"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Wellness Event</span>
+            <span class="fig-cat">Event</span>
+        </figcaption>
+    </figure>
+            <figure class="grid-item" data-category="wedding">
+        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A1rG/E0hVhj0rS4K1z63EAugEPTpircl2TESrdKy5+5pydi60YzRVaO63IDmiruRY42K4McobrUy37bX3E/NTLOEO+5uauPYxyt6Una47tIW2uW8kcmiowoh+TriipsylJH//2Q==')"></div>
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAHgAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A1rG/E0hVhj0rS4K1z63EAugEPTpircl2TESrdKy5+5pydi60YzRVaO63IDmiruRY42K4McobrUy37bX3E/NTLOEO+5uauPYxyt6Una47tIW2uW8kcmiowoh+TriipsylJH//2Q==" data-src="assets/img/l7.jpg"             alt="Syafiq and Wife"
+             class="blur-img is-loading"
+             loading="lazy"             width="600" height="800">
+        <figcaption>
+            <span class="fig-title">Syafiq and Wife</span>
+            <span class="fig-cat">Wedding</span>
+        </figcaption>
+    </figure>
+    </section>
+
+
+
+
+</div>
+<div id="page-sec-video" class="page-section" style="display: none;">
+
+
+<!-- ═══ VIDEO ═══ -->
+<section class="portfolio-hero">
+    <h1>Video Work</h1>
+</section>
+
+<section class="video-grid">
+                <article class="video-card portrait-video" data-youtube-id="DSFKOffE4l4" data-youtube-url="https://www.instagram.com/reel/DSFKOffE4l4/" data-is-portrait="true">
+        <div class="video-thumb">
+            <img src="assets/img/DSC00407.JPG" alt="DOP of Product Activation - Amani" loading="lazy" width="800" height="450">
+            <span class="video-play">&#9654;</span>
+            <span class="video-duration">Reel</span>
+        </div>
+        <div class="video-info">
+            <div class="video-meta">
+                <span class="video-type">Product Activation</span>
+                <span class="video-year">Nov 2025</span>
+            </div>
+            <h3>DOP of Product Activation - Amani</h3>
+            <p>Product Activation Commercial Shoot - Amani</p>
+        </div>
+    </article>
+            <article class="video-card " data-youtube-id="KY4lsKoxXMk" data-youtube-url="https://www.youtube.com/watch?v=KY4lsKoxXMk" data-is-portrait="false">
+        <div class="video-thumb">
+            <img src="https://img.youtube.com/vi/KY4lsKoxXMk/hqdefault.jpg" alt="Testimonial Interview" loading="lazy" width="800" height="450">
+            <span class="video-play">&#9654;</span>
+            <span class="video-duration">1:45</span>
+        </div>
+        <div class="video-info">
+            <div class="video-meta">
+                <span class="video-type">Corporate Video</span>
+                <span class="video-year">Oct 2025</span>
+            </div>
+            <h3>Testimonial Interview</h3>
+            <p>Testimonial Interview for SRKK Transform 2026</p>
+        </div>
+    </article>
+            <article class="video-card portrait-video" data-youtube-id="DSCk5f0k6-R" data-youtube-url="https://www.instagram.com/reel/DSCk5f0k6-R/" data-is-portrait="true">
+        <div class="video-thumb">
+            <img src="assets/img/IMG_4367.jpg" alt="Hyrox Amani - Product Activation" loading="lazy" width="800" height="450">
+            <span class="video-play">&#9654;</span>
+            <span class="video-duration">Reel</span>
+        </div>
+        <div class="video-info">
+            <div class="video-meta">
+                <span class="video-type">Commercial / Event</span>
+                <span class="video-year">Sep 2025</span>
+            </div>
+            <h3>Hyrox Amani - Product Activation</h3>
+            <p>Product Activation - Hyrox - Amani</p>
+        </div>
+    </article>
+            <article class="video-card portrait-video" data-youtube-id="DRq39kUkYHw" data-youtube-url="https://www.instagram.com/reel/DRq39kUkYHw/" data-is-portrait="true">
+        <div class="video-thumb">
+            <img src="assets/img/tatler_teaser_thumb.jpg" alt="Tatler Gala Night - Teaser Video" loading="lazy" width="800" height="450">
+            <span class="video-play">&#9654;</span>
+            <span class="video-duration">Reel</span>
+        </div>
+        <div class="video-info">
+            <div class="video-meta">
+                <span class="video-type">Fashion / Event Teaser</span>
+                <span class="video-year">Dec 2025</span>
+            </div>
+            <h3>Tatler Gala Night - Teaser Video</h3>
+            <p>Tatler Gala Night Teaser Video - Tatler X Beauty Co</p>
+        </div>
+    </article>
+        </section>
+
+
+</div>
+<div id="page-sec-experience" class="page-section" style="display: none;">
+
+
+<!-- ═══ EXPERIENCE ═══ -->
+<section class="portfolio-hero">
+    <h1>Experience</h1>
+</section>
+
+<!-- PART 1: VISUAL MILESTONES -->
+<section class="timeline">
+    <div class="section-label" style="margin-bottom: 2rem;">01 / Visual Milestones</div>
+            <article class="timeline-item">
+        <div class="timeline-year">Feb 2026</div>
+        <div class="timeline-content">
+            <div class="timeline-body">
+                <div class="timeline-text">
+                    <h3>Product Activation - CNY Shoot - Kit Bundle</h3>
+                    <span class="timeline-org">Wonderbrew</span>
+                    <p>Product Activation - CNY Shoot - Kit Bundle - Wonderbrew</p>
+                                    </div>
+                                <div class="timeline-photo grid-item exp-carousel" data-carousel>
+                                                            <div class="exp-slide active">
+                        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAGQAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8Aw7W1DzhW4zU93pzKwEa5pxjbAdDzU6zyoynOcda5rycrp6BbQrJpMzKCUNFa/wDasgAAUY+lFbXRJAsUaDAqKGHy5SzHcDUjdaQVjexVyf8AdelFV6KCT//Z')"></div>
+                        <img src="assets/img/4704fb53-8e33-46f7-8f42-c302471b02cb.JPG"
+                             alt="Product Activation - CNY Shoot - Kit Bundle"
+                             class="blur-img is-loaded"
+                             loading="lazy">
+                    </div>
+                                                            <div class="exp-slide ">
+                        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAGwAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A31u0KbgwxQt2h53CuWW1vETaJOKbEtw5ZCxytJVUKzOqOoxA43iiuWazuSepope1QWZckdi3B4oB2nd3pGpD0rmNCcTnFFVs0UhXP//Z')"></div>
+                        <img src="assets/img/b095f7b2-6ab8-46a4-9d4a-b1855ba57960.JPG"
+                             alt="Product Activation - CNY Shoot - Kit Bundle"
+                             class="blur-img is-loaded"
+                             loading="lazy">
+                    </div>
+                                                            <div class="exp-slide ">
+                        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgAGwAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A0rq+htZc9c1Uk1iIjIrBln3TquSS3Y1oQaZvf5uAaXPInlTLA1NTznFFUbmx8iUpnpRRzyDlRFdwAamgAwAa6JNqhT6CqN2i/alO0ZzV3sKNy9iC4iM0pfIoqU9aKQj/2Q==')"></div>
+                        <img src="assets/img/eef541cd-2962-49f2-a3c7-6a68b911048e.JPG"
+                             alt="Product Activation - CNY Shoot - Kit Bundle"
+                             class="blur-img is-loaded"
+                             loading="lazy">
+                    </div>
+                    
+                                        <div class="carousel-dots">
+                                                <span class="dot active"></span>
+                                                <span class="dot "></span>
+                                                <span class="dot "></span>
+                                            </div>
+                                    </div>
+                            </div>
+        </div>
+    </article>
+            <article class="timeline-item">
+        <div class="timeline-year">Dec 2025</div>
+        <div class="timeline-content">
+            <div class="timeline-body">
+                <div class="timeline-text">
+                    <h3>Tatler Gala Night</h3>
+                    <span class="timeline-org">Tatler X Beauty Co</span>
+                    <p>DOP - Directing the shoot with my team.</p>
+                                        <div class="exp-video-link" style="margin-top: 1.25rem;">
+                        <button type="button" class="btn-exp-video open-exp-video" data-video-url="https://www.instagram.com/reel/DRq39kUkYHw/">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="display:inline-block; vertical-align:middle; margin-right:5px;"><path d="M8 5v14l11-7z"/></svg>
+                            Watch Reel Video
+                        </button>
+                    </div>
+                                    </div>
+                                <div class="timeline-photo grid-item exp-carousel" data-carousel>
+                                                            <div class="exp-slide active">
+                        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgADwAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8Alls4pMuV5rK1W3aSEBFxt7VKurPjgVWuNSfO4gYpD6GKYnB+6aK0DqGT/q1opiP/2Q==')"></div>
+                        <img src="assets/img/IMG_1919.jpg"
+                             alt="Tatler Gala Night"
+                             class="blur-img is-loaded"
+                             loading="lazy">
+                    </div>
+                                                            <div class="exp-slide ">
+                        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgADwAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8ALXT44z8tQi3MV428/LV6M85qrqLMsi4/ipMpDGJLHHSilQMFGaKi7L0P/9k=')"></div>
+                        <img src="assets/img/IMG_1957.jpg"
+                             alt="Tatler Gala Night"
+                             class="blur-img is-loaded"
+                             loading="lazy">
+                    </div>
+                                                            <div class="exp-slide ">
+                        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgADwAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AuyqsiZBrPJkijfaeajub4LHiMHNUmu5tyhsc0txp2HLdS45Vs0VM9wVIAA6UUWFc/9k=')"></div>
+                        <img src="assets/img/IMG_1998.jpg"
+                             alt="Tatler Gala Night"
+                             class="blur-img is-loaded"
+                             loading="lazy">
+                    </div>
+                    
+                                        <div class="carousel-dots">
+                                                <span class="dot active"></span>
+                                                <span class="dot "></span>
+                                                <span class="dot "></span>
+                                            </div>
+                                    </div>
+                            </div>
+        </div>
+    </article>
+            <article class="timeline-item">
+        <div class="timeline-year">Nov 2025</div>
+        <div class="timeline-content">
+            <div class="timeline-body">
+                <div class="timeline-text">
+                    <h3>DOP of Product Activation</h3>
+                    <span class="timeline-org">Amani</span>
+                    <p>DOP of Product Activation - Amani</p>
+                                        <div class="exp-video-link" style="margin-top: 1.25rem;">
+                        <button type="button" class="btn-exp-video open-exp-video" data-video-url="https://www.instagram.com/reel/DSFKOffE4l4/">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="display:inline-block; vertical-align:middle; margin-right:5px;"><path d="M8 5v14l11-7z"/></svg>
+                            Watch Reel Video
+                        </button>
+                    </div>
+                                    </div>
+                                <div class="timeline-photo grid-item exp-carousel" data-carousel>
+                                                            <div class="exp-slide active">
+                        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgADQAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AvJqoWPMXX3qOPVGuXw45Fc+rkSqM8GrVyxgQlODioYzSldy5JOaK5Vr+43H94aKnkZJ//9k=')"></div>
+                        <img src="assets/img/DSC00407.JPG"
+                             alt="DOP of Product Activation"
+                             class="blur-img is-loaded"
+                             loading="lazy">
+                    </div>
+                                                            <div class="exp-slide ">
+                        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgADQAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AhQouKlkkiWIsWH0rKlkYYwafOAttu7moQ3ZDmuoyaKyd5ophof/Z')"></div>
+                        <img src="assets/img/DSC00569.JPG"
+                             alt="DOP of Product Activation"
+                             class="blur-img is-loaded"
+                             loading="lazy">
+                    </div>
+                                                            <div class="exp-slide ">
+                        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgADQAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8AhnmcShFOK6rSpfMtVHOQK5H71+oPTNdpaRrHAoUdqQExFFGaKoR//9k=')"></div>
+                        <img src="assets/img/DSC00485.JPG"
+                             alt="DOP of Product Activation"
+                             class="blur-img is-loaded"
+                             loading="lazy">
+                    </div>
+                    
+                                        <div class="carousel-dots">
+                                                <span class="dot active"></span>
+                                                <span class="dot "></span>
+                                                <span class="dot "></span>
+                                            </div>
+                                    </div>
+                            </div>
+        </div>
+    </article>
+            <article class="timeline-item">
+        <div class="timeline-year">Oct 2025</div>
+        <div class="timeline-content">
+            <div class="timeline-body">
+                <div class="timeline-text">
+                    <h3>Transform 2026 - Testimonial Video</h3>
+                    <span class="timeline-org">SRKK GROUP</span>
+                    <p>Directed a small interview with my team.</p>
+                                    </div>
+                                <div class="timeline-photo grid-item exp-carousel" data-carousel>
+                                                            <div class="exp-slide active">
+                        <div class="blur-placeholder" style="background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAhCAIAAABWXBxEAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAD40lEQVQ4jTWUy7Kcxw2DAZD9z5FSduQ8YLLNuyeVWJLrzKWbQBbj7HkpgsDHf/z9n/f74+fPH/fH/VrXb9++ffv1l9ttETiT184xjVKt6/bx5eOjpPvj/p/ff//x82cXcbVuV9tLxJzn80GluwSwqFCigeRkP84hXo/nvO45r1ZO01+uKt4AtBI/MgV1V3f1RQYJJgnmNfa8njifyqP346dtBV8/1rpuVRJ2lbvRTZWoAsvBTDwz54xeS6+l3fc//huk+rrdfv3Ll491XTPP+AkGBAkRUBgSDlJw2s86zd2z/wiInMyNOKWL6JNjzxkGYMAASJxkkgEOc+BX31bGBo/nfvZnd5ECOJGHE0ihAgB27Mw5Z8ebmL4tThBEOD73s0u1ZjC2Y+BQIkmCCXw8+5ydTMk9Z4Oohng8z/0iuMbaM+ecxADezSIJI5PZ8Rbc9/u9SysjYpCZl7HG2sev/ZrZSADwT/FYDBnGiJuzSWLG25kddtjH9Tp57n3OsQcJAQkldLGFEgj0X79SApWTc2aAA0ooDH3mbI+NWHQXimQosgAS/bdfSuIxP1/EQWIw9CiEYcMmQRLFtNiFFlog2LclSj4KaAcJ3kbamSNPORIJCO+vRwDFktSfj6Bw3/h+z/2Z2Ml5nv3Yfp0yGloSgwph8MbqNLSqVv/7xwlzP/z+mc+nZzw++5w9DkqF7lIvQRtcULT6ul11w7r6X993ME/z85nHzpnYHmccwyovpAGEGu4I1eVb8Sv6o39+ngm36UjQKqVka8+8BjbOmfEOdohePWH6lg8ddO/xHkwo8WpVlQQjj2M85zXwHJ9z5kysqj3bYq6PuT4aABiE9X8PVBEEpAn9nDnGHO99ZigCrq51+1p9a0gFVHGVqhB4wqLq/Q0lAqISHVJshOf4cX9pdaAqdml1ATy2TSAOkIhEl4ooraSrrtXVxfPwZ1qsEldVlxJMJs5MxrFDUCpydV/duq1eJXvGO6/TXVXvAVQSQoAT2EEsEhTF7r5d6+NqIedkzgTuoiSReucdBEUaEjpQEELC1fpYuopIIPQqiR0QIKj3toSEqkgKnARgVdW1dLW6GDMlBCI7YEAbSfaZmbAkFagSKUpdXauqJJGWMBp74jb+BIPHe8+MMVLlfU2r+i2LiMQhQlKJ7OmAE8T28YxtI7ARubtWQ6IIJBMIKFW3SHncAeP4ncVQEEEnHlhwBAjUm2QAVSVVtz1uAgZsOCQloki/67RUXdVVij1OwuQNUxFsgAmC5E9ckGKBoKq7e1V3kQYnMzbOydt5QAMAkDDAm84QQYpVVSUVSQJEkpm3LCmJwP8ATPgsQr0COQkAAAAASUVORK5CYII=')"></div>
+                        <img src="assets/img/IMG_3599.PNG"
+                             alt="Transform 2026 - Testimonial Video"
+                             class="blur-img is-loaded"
+                             loading="lazy">
+                    </div>
+                                                            <div class="exp-slide ">
+                        <div class="blur-placeholder" style="background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAbCAIAAADzvTiPAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADeklEQVQ4jV2UW28k1w2Eq4rs7hmNVrK8G+0GRpKnGP5JeQuQ/4/4Eksz3eeQlYeRESAFPhIkeKmP//rHPwHcjutv//l1P26n08N3L6+PT19ifWyuy+ny9dvrTz/+7ae//+XP314ezpvEuwBk1Wz3nId70oWeNY/uWsXT6fT4/On1y/Pnl0+Xy7ZkkARoAwCJvO3X7jqOa80dnq5jjluNPYJPn87fvr789Ycv316fnx7PS6ZI43/K6/vv1TXnXnMnXR3juB3HFT0eTvnl5fL6+fG7p/O2poIgCfuPAnm7vbW7anZXCNQcY99vb/vtrece6jWZSQnE/yt++Pqnqqru7o9ZABiQ8nw6Pz09Pj89Xh4elnXVRwECJgEwvn5+nvWHurvd3d0NOCNO23o+b9u2RQQg2/eEqu6u3I8rIIP3xqHIjHEc7t6W5fG8nbfFxtv7/un5eTudMlO6XwrZdbTVjdltm1SGltzdcwltS0q6HfXvX96fXr5/uFzWdY0QYBspl91udHWVAXawq2BE/Jq5mHkd/OVtPv38dr48rusWIduznbQDaJi2DdsG2mUMvu8Rb1p+c14GT+8HT+djWRdJ1R7ldLsNGABsl+lpCOVizG0c49jHse+3G/N6NOKWgOreeUw0XO1qVHu222CToLtpBzpRwqCHK0ZVNaZtO+/ZbVfbDbcNECQkIIkgkrWpzlmRdVTP6q4GnEyxG/O+PwMQIVJkkABho0uulTNYDdDFNuCMhZ5A2WjYIiVKDBGE7TlrjKox5jHA7BaNu73yqFnVs3t2g0whRJEpEZzV+5i3fbzfhtaRXkpLIaCAlL+/H253m+YSXEKpkCIkAd19jPm+j7iOXkb2tGiJKSIjM6vcDZFLaIlYMjMy7qGAwlyKy3Dsw7dR++jRmIUESEKASOIOGIlKKgnBcI951PV6q9AyGGvkluuMXHOLICwiyJBAGYRJQ4YIwO45xj46NK3sWDwbkZVb6OM2YigUAaoA2bJpE4abPaCBDre6BMA9c4kgITIiIkSFwTaHAQJEoIkKVnBQachtY1ZHZoZNklRESFKDbtu0CBEE2claNENH0+VZLUCZyzIbbhgEJQkADYiRig96WahkJYflsooCmLFkzx5u3q1FwjD8sfQ7MuD7+8MkHFJSlBQRJA00PpBqfDw5P2x655a7u9x2C53yGv4vOpyXqHy5j34AAAAASUVORK5CYII=')"></div>
+                        <img src="assets/img/IMG_3600.PNG"
+                             alt="Transform 2026 - Testimonial Video"
+                             class="blur-img is-loaded"
+                             loading="lazy">
+                    </div>
+                                                            <div class="exp-slide ">
+                        <div class="blur-placeholder" style="background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAkCAIAAAAGkY33AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAE7ElEQVRIiU2VW45cuRFEIx/3VneXZEkeyDLstXsRXonX4bGmu6vug2QyH/6o6cEkwEQQyJMRHwRI//r3f6aXeaYbhXF2jo44c57wXfO40KF1IFpFR5myL5LMBGI99tMTkcnlUpPhAgcCiKpkSqYSAgqZKACgLM7iLNHt9h4FAAvnhR08AUMOpKEmwYWTUYnKQiYSbEmeMpO1b68BAEgp0iSJhSbS0ntFL7KiCURGjpk2kWAvaZOalXp780IBSZWazqkcAq80yiEyVppMPj3OnsfAhFrIds7jHDrO9yhEgimNa5FcpRYJKhdMXWawC3tETq9m3JLbxO1u9+3Q87h5IguEXKSelpIVqgVE0QQnZREVgwgaiT6wnXbb2u126HFsUZRFRFglJYsEKsVIKucsKuISATNRRJznuN2P99t92w9t7Uhw0kLMGbHSrBWygJEoRyBdPHNONqvW7HY/3t7v9/t2tq6jHUlakiRS8AGzpVxIkUj3QC824j74vudt67dt37a9tW42NawnSdAs4qSwclMMUCAREQqfBKKj19s9bts4jtOse8yq0JXDM3yO6VmSTrCVB3FUIjMSSZzAOXJv82zDbER4ZQKlX66XbjN8mI/wnMrTdIqAwARiZmZCMRUqMr3SMyIzIlJ/fP96206b3npmuJn0yU+ryGXRZZGL6koofw57efKLgqmqMiI8Uv/xzx/839f70WSnDETm9JqpT3qV62e5PBUnxXmp/S9X//wy3jaiqsqsSP3x9x9j5q+vt2XZK2MVWlVUV1k/y/N3ulw9jfCui396ti8vy3WVu8AIoNK//vJtP/u3n+/7fnTOTyu+Pi8vT8uiS5XOlArRYiF+WuR6ketFrivX5EmpLy+Xb18//+37t3YeO8dV/OuLPq2w6G17K94XjkVOESdgFXle9XpZEOFemj5XpS+fn3/5etVol+ovKy+SZns7d098eiJ6Aa+ZVUSsqk+XtTLTSffXV+t9SbuuFE8qoSokSHbPYe4R0NRlgoeXJScvUGeNqtL+9uucE6NfarxogZkZVcUVa3lVVKAbzZDT6T7odO7JPeBeSuNGM9iGxFgoIMSEqmLCRRkoAKflLDomvbe899yHtzHnMOWcXI50pBNKhFW5IlVzXSuZR6IZnTO3kfdm29HPs/XWpw0FgKKqykKBRGRdNCXNi7wyc3htFrfm+zn2s7fWem/TRririHIgwRawJCkGC4GTY5QcXrce74fdjn6crbc2xpjTwj0zVHThRIG659bmCBSIqc4Rt+a/7fP9GPejHcfRWjcbPmdEZERWKYkSZxTO4e97F5k2XZlup/289d+2fj/62VpvzczcZ0Q+qqqUREDsWcPm0QYRhXuh3vfxv/d229vZxyOquz/IyMqsqlJiicKY2S2mBxHOym7+83a+3s797Danu7v7wy+zsj7gBPWZR5/dPCNFyCPPZtvetv1s3Tw8P5JmVdWjAwVtY+7N9jZtBgFClFU2vXVrw4bND+QPrKpQBQC67X1vo5tHFhEICE+bbuZzuns8XB6ngCp6kAB0P0fv0yOqKjIj8hzzaNbN3TMyqwACPR5qEf5UOmx6BBUAuNeYvh19b2bTIysLVQ+CQL//z/j9Do1IAkRIhYtozDyG9+EeWR/5CvQ79GH8UEpUzLSoLKrMUqCI8nzE/Zj8kyrQH5v+DwS/BzGa/SiDAAAAAElFTkSuQmCC')"></div>
+                        <img src="assets/img/IMG_3601.PNG"
+                             alt="Transform 2026 - Testimonial Video"
+                             class="blur-img is-loaded"
+                             loading="lazy">
+                    </div>
+                    
+                                        <div class="carousel-dots">
+                                                <span class="dot active"></span>
+                                                <span class="dot "></span>
+                                                <span class="dot "></span>
+                                            </div>
+                                    </div>
+                            </div>
+        </div>
+    </article>
+            <article class="timeline-item">
+        <div class="timeline-year">Sep 2025</div>
+        <div class="timeline-content">
+            <div class="timeline-body">
+                <div class="timeline-text">
+                    <h3>Product Activation</h3>
+                    <span class="timeline-org">Hyrox - Amani</span>
+                    <p>Product Activation - Hyrox - Amani</p>
+                                        <div class="exp-video-link" style="margin-top: 1.25rem;">
+                        <button type="button" class="btn-exp-video open-exp-video" data-video-url="https://www.instagram.com/reel/DSCk5f0k6-R/">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="display:inline-block; vertical-align:middle; margin-right:5px;"><path d="M8 5v14l11-7z"/></svg>
+                            Watch Reel Video
+                        </button>
+                    </div>
+                                    </div>
+                                <div class="timeline-photo grid-item exp-carousel" data-carousel>
+                                                            <div class="exp-slide active">
+                        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgADwAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8ATUJ9sAJGawbgQvk4+Y1rzN5q4PasG5YpMcUlsHUh8minec3tRQM//9k=')"></div>
+                        <img src="assets/img/IMG_4367.jpg"
+                             alt="Product Activation"
+                             class="blur-img is-loaded"
+                             loading="lazy">
+                    </div>
+                                                            <div class="exp-slide ">
+                        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgADQAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A521J3DNXmdVGTzWNE7dM1KHYEjOaxlC7udMaiSsSSSZc0VXYnNFVyk8x/9k=')"></div>
+                        <img src="assets/img/DSC00222.JPG"
+                             alt="Product Activation"
+                             class="blur-img is-loaded"
+                             loading="lazy">
+                    </div>
+                                                            <div class="exp-slide ">
+                        <div class="blur-placeholder" style="background-image: url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD//gA7Q1JFQVRPUjogZ2QtanBlZyB2MS4wICh1c2luZyBJSkcgSlBFRyB2ODApLCBxdWFsaXR5ID0gNDAK/9sAQwAUDg8SDw0UEhASFxUUGB4yIR4cHB49LC4kMklATEtHQEZFUFpzYlBVbVZFRmSIZW13e4GCgU5gjZeMfZZzfoF8/9sAQwEVFxceGh47ISE7fFNGU3x8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8/8AAEQgADQAUAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAQACEQMRAD8A5iEjHNNlXBJA4pgHGc1Kh3AKaQyNcEUUMMMQKKYrn//Z')"></div>
+                        <img src="assets/img/DSC00286.JPG"
+                             alt="Product Activation"
+                             class="blur-img is-loaded"
+                             loading="lazy">
+                    </div>
+                    
+                                        <div class="carousel-dots">
+                                                <span class="dot active"></span>
+                                                <span class="dot "></span>
+                                                <span class="dot "></span>
+                                            </div>
+                                    </div>
+                            </div>
+        </div>
+    </article>
+    </section>
+
+<!-- PART 2: PROFESSIONAL HISTORY / RESUME -->
+<section class="resume-section">
+    <div class="section-label" style="margin-bottom: 2rem;">02 / Work History</div>
+    <div class="resume-grid">
+                <article class="resume-card">
+            <div class="resume-header">
+                <h3 class="resume-company">Blackout Studio</h3>
+                <span class="resume-period">April 2023 — Present</span>
+            </div>
+            <span class="resume-role">DOP &amp; Main Photographer</span>
+                        <ul class="resume-bullets">
+                                <li>DOP</li>
+                                <li>Main Photographer</li>
+                            </ul>
+                    </article>
+                <article class="resume-card">
+            <div class="resume-header">
+                <h3 class="resume-company">Scrumptious Studio</h3>
+                <span class="resume-period">Jan 2021 — Mar 2023</span>
+            </div>
+            <span class="resume-role">Videographer</span>
+                        <ul class="resume-bullets">
+                                <li>Main videographer of the team</li>
+                                <li>Handles shoot and edit of events and wedding videos.</li>
+                            </ul>
+                    </article>
+            </div>
+</section>
+
+<section class="exp-skills">
+    <div class="section-label">Capabilities</div>
+    <div class="skills-grid">
+        <div class="skill-item"><span class="skill-name">Photography</span><span class="skill-detail">Portrait / Editorial / Landscape / Street</span></div>
+        <div class="skill-item"><span class="skill-name">Video</span><span class="skill-detail">Direction / Cinematography / Post-production</span></div>
+        <div class="skill-item"><span class="skill-name">Post</span><span class="skill-detail">Lightroom / Capture One / DaVinci Resolve / Premiere</span></div>
+        <div class="skill-item"><span class="skill-name">Creative</span><span class="skill-detail">Art direction / Moodboarding / Storyboarding</span></div>
+    </div>
+    <div class="center-link" style="margin-top:3rem">
+        <a href="?page=contact" class="btn">Work Together</a>
+    </div>
+</section>
+
+
+</div>
+<div id="page-sec-contact" class="page-section" style="display: none;">
+
+
+<section class="contact-layout">
+    <div class="contact-left">
+        <span class="section-label">Contact</span>
+        <h1>Let's create<br><em>something real.</em></h1>
+        <p>For bookings, commercial shoots,<br>and direct inquiries.</p>
+        <div class="contact-info">
+            <a href="https://wa.me/60102174737" target="_blank" rel="noopener" class="contact-phone">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="display:inline-block; vertical-align:middle; margin-right:6px; color:#25D366;"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                +6010 217 4737
+            </a>
+            <a href="mailto:ianshih.work@gmail.com">ianshih.work@gmail.com</a>
+            <a href="https://instagram.com/blackout_studio_kl" target="_blank" rel="noopener" class="contact-instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="display:inline-block; vertical-align:middle; margin-right:6px; color:#e5c07b;"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                @blackout_studio_kl
+            </a>
+        </div>
+    </div>
+    <div class="contact-right whatsapp-card-container">
+        <div class="whatsapp-card">
+            <div class="qr-frame grid-item">
+                <div class="blur-placeholder" style="background-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAIAAAAC64paAAAACXBIWXMAAA7EAAAOxAGVKw4bAAACQElEQVQ4jU1Uy5KjMAyUbfkBOJP8/6fML81hkkoRbCxLe+hdajlQ4ELdUqsb9/39/X6/932fc3rvSymllBgjEanqnBP3McZ5nnNOM2Pmbdtqrfx+v5/P5+v1GmMwcykl54xKInLOmZmZich5nmMMVY0xjjHMjPd9f71ePz8/rbWU0rZtOec5p4iEEFJK3nszm3Mex/H5fEQkpQR+BmRr7TgOoIYQwOacY2ZmNrMxBhGNMXrveBURRm/e+xgjM4cQYoxgizHmnGOMzrne+3memAiHzMze+6u9lNIFYWZENOcEec55WRZVXdc153y/32utfLE551Bznqf3/tJMRJZl8d4z87quzrl1Xe/3++12Y/SMj8YYx3EAJYTgnFPVz+eTcw4hqKpzDkBEZGaM0bHJ3vucEzpBOcjuvYcKzPz19QWZiIg/nw8EZGZgQwXAAxSHIuKcwzPuPMaAKqWU/3mcc/CTqkKU1tr574KcDA3nnGgSamFg+Am2DSEwM7YdY1zXtdbKj8cjpYRpe+/MDMGIiJlTSq01ESEiIkILpZRa6+12Y1hCVWEDGEtEVBXrgZPBj8CIiIiYGbfW9n1/Pp+tNVWFJZChnHPOuZSCjWD+1trv7y+Sx713ZKO15r1fluVKEshRfBwHUoBs/Z1ZVXHae48xXom9dgtEM0NyxhgYU1X/ehMpg6QwLJwA8UopWDv+B/hhpJR42zYkG0uKMcLnl1WuMjRSStm27fF41Fq51oo+4SS4moj+B4LDsQhVvYr/ANW+CJvomZyGAAAAAElFTkSuQmCC')"></div>
+                <img src="assets/img/whatsapp_qr.png" alt="Scan to WhatsApp +60102174737" class="qr-code-img blur-img is-loaded">
+            </div>
+            <div class="whatsapp-card-content">
+                <h3>Scan QR to Chat</h3>
+                <p>Point your camera to start a chat on WhatsApp directly with Ian.</p>
+                <a href="https://wa.me/60102174737" target="_blank" rel="noopener" class="btn-whatsapp">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    Start Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+</div>
+<div id="page-sec-admin" class="page-section" style="display: none;">
+
+
+<!-- ═══ ADMIN PORTAL ═══ -->
+<section class="admin-container">
+    
+    <!-- LOGIN CARD -->
+    <div class="admin-login-card" id="admin-login">
+        <div class="admin-login-header">
+            <span class="admin-badge">SYSTEM ACCESS</span>
+            <h2>Admin Login</h2>
+            <p>Enter your password to access photo &amp; video management.</p>
+        </div>
+        <form id="admin-login-form" class="admin-form">
+            <div class="form-field">
+                <label for="admin-password">Password</label>
+                <input type="password" id="admin-password" placeholder="Enter password (e.g. admin123)" required autofocus>
+            </div>
+            <div id="admin-login-error" class="form-error-msg" style="display:none;"></div>
+            <button type="submit" class="btn btn-full">Login to Admin</button>
+        </form>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div class="admin-dashboard" id="admin-dashboard" style="display:none;">
+        <div class="admin-header">
+            <div>
+                <span class="admin-badge">PORTFOLIO CONTROL</span>
+                <h1>Management Dashboard</h1>
+            </div>
+            <button id="admin-logout-btn" class="btn btn-outline btn-sm">Logout</button>
+        </div>
+
+        <!-- TABS -->
+        <div class="admin-tabs">
+            <button class="admin-tab-btn active" data-tab="tab-photos">📷 Manage Photos</button>
+            <button class="admin-tab-btn" data-tab="tab-categories">🏷️ Categories</button>
+            <button class="admin-tab-btn" data-tab="tab-videos">🎬 Manage Videos</button>
+            <button class="admin-tab-btn" data-tab="tab-experience">🎓 Experience Milestones</button>
+        </div>
+
+        <!-- TAB 1: PHOTOS -->
+        <div class="admin-tab-panel active" id="tab-photos">
+            <div class="admin-grid-layout">
+                <div class="admin-card">
+                    <h3>Upload &amp; Auto-Rename Photo</h3>
+                    <p class="help-text">Uploaded photos are automatically renamed according to category prefix (e.g., <code>b1.jpg</code>, <code>p1.jpg</code>, <code>l1.jpg</code>, <code>f1.jpg</code>) and compressed for ultra-fast web loading.</p>
+                    <form id="add-photo-form" class="admin-form" enctype="multipart/form-data">
+                        <div class="form-field">
+                            <label for="photo-category-select">Category</label>
+                            <select id="photo-category-select" name="category" required></select>
+                        </div>
+                        <div class="form-field">
+                            <label for="photo-alt">Title / Caption</label>
+                            <input type="text" id="photo-alt" name="alt" placeholder="e.g. Sunset in Taipei" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="photo-file">Select Image File (JPG / JPEG / PNG / WebP)</label>
+                            <input type="file" id="photo-file" name="image" accept="image/*,.jpg,.jpeg,.png,.webp,.JPG,.JPEG" required>
+                        </div>
+                        <button type="submit" class="btn btn-full">Upload &amp; Auto-Rename Photo</button>
+                    </form>
+                </div>
+
+                <div class="admin-card span-2">
+                    <div class="card-header-bar">
+                        <h3>Photo Gallery</h3>
+                        <select id="admin-photo-filter" class="select-sm">
+                            <option value="all">All Categories</option>
+                        </select>
+                    </div>
+                    <div id="admin-photo-grid" class="admin-photo-grid"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 2: CATEGORIES -->
+        <div class="admin-tab-panel" id="tab-categories">
+            <div class="admin-grid-layout">
+                <div class="admin-card">
+                    <h3>Add New Category</h3>
+                    <p class="help-text">Categories define automatic filename prefixing rules for uploaded photos.</p>
+                    <form id="add-category-form" class="admin-form">
+                        <div class="form-field">
+                            <label for="cat-name">Category Name</label>
+                            <input type="text" id="cat-name" name="name" placeholder="e.g. Fashion, Street, Architecture" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="cat-prefix">Filename Prefix</label>
+                            <input type="text" id="cat-prefix" name="prefix" placeholder="e.g. f, s, a" maxlength="3" required>
+                            <span class="field-hint">e.g., prefix <code>f</code> auto-renames files to <code>f1.jpg</code>, <code>f2.jpg</code></span>
+                        </div>
+                        <button type="submit" class="btn btn-full">Create Category</button>
+                    </form>
+                </div>
+
+                <div class="admin-card span-2">
+                    <h3>Existing Categories</h3>
+                    <div id="admin-category-list" class="admin-category-list"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 3: VIDEOS -->
+        <div class="admin-tab-panel" id="tab-videos">
+            <div class="admin-grid-layout">
+                <div class="admin-card">
+                    <h3>Add New Video Project</h3>
+                    <form id="add-video-form" class="admin-form" enctype="multipart/form-data">
+                        <div class="form-field">
+                            <label for="video-title">Project Title</label>
+                            <input type="text" id="video-title" name="title" placeholder="e.g. Neon Horizon" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="video-type">Project Type</label>
+                                <input type="text" id="video-type" name="type" placeholder="e.g. Short Film, Brand Film" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="video-year">Year</label>
+                                <input type="text" id="video-year" name="year" value="2026" required>
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <label for="video-duration">Duration</label>
+                            <input type="text" id="video-duration" name="duration" placeholder="e.g. 3:45" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="video-youtube">YouTube Video Link</label>
+                            <input type="url" id="video-youtube" name="youtube_url" placeholder="e.g. https://www.youtube.com/watch?v=dQw4w9WgXcQ" required>
+                            <span class="field-hint" style="font-size:0.75rem; color:var(--muted); margin-top:0.3rem; display:block;">Paste YouTube video link. High-res thumbnail auto-generates if no file uploaded!</span>
+                        </div>
+                        <div class="form-field">
+                            <label for="video-thumb">Custom Thumbnail (Optional)</label>
+                            <input type="file" id="video-thumb" name="thumb" accept="image/*">
+                        </div>
+                        <div class="form-field">
+                            <label for="video-desc">Description</label>
+                            <textarea id="video-desc" name="desc" rows="3" placeholder="Brief description of project..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-full">Add Video Project</button>
+                    </form>
+                </div>
+
+                <div class="admin-card span-2">
+                    <h3>Video Projects</h3>
+                    <div id="admin-video-list" class="admin-video-list"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 4: EXPERIENCE -->
+        <div class="admin-tab-panel" id="tab-experience">
+            <div class="admin-grid-layout">
+                <div class="admin-card">
+                    <h3>Add Experience Milestone</h3>
+                    <p class="help-text">Add a milestone story and story photo for your Experience page timeline.</p>
+                    <form id="add-experience-form" class="admin-form" enctype="multipart/form-data">
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="exp-year">Year Range</label>
+                                <input type="text" id="exp-year" name="year" placeholder="e.g. 2024 — Now" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="exp-org">Organization / Location</label>
+                                <input type="text" id="exp-org" name="org" placeholder="e.g. Independent / Taipei" required>
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <label for="exp-role">Role / Position Title</label>
+                            <input type="text" id="exp-role" name="role" placeholder="e.g. Freelance Director & Photographer" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="exp-detail">Story Description</label>
+                            <textarea id="exp-detail" name="detail" rows="3" placeholder="Describe this milestone story..." required></textarea>
+                        </div>
+                        <div class="form-field">
+                            <label for="exp-photo">Milestone Story Photo (Optional)</label>
+                            <input type="file" id="exp-photo" name="photo" accept="image/*,.jpg,.jpeg,.png,.webp,.JPG,.JPEG">
+                        </div>
+                        <button type="submit" class="btn btn-full">Add Milestone Story</button>
+                    </form>
+                </div>
+
+                <div class="admin-card span-2">
+                    <h3>Experience Milestones</h3>
+                    <div id="admin-experience-list" class="admin-video-list"></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+</div>
+</main>
+
+<footer>
+    <div class="footer-inner">
+        <span class="logo">IAN SHIH</span>
+        <span class="footer-copy">&copy; 2026 Ian Shih. All rights reserved.</span>
+        <div class="footer-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://behance.net" target="_blank" rel="noopener">Behance</a>
+        </div>
+    </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Photo lightbox">
+    <button class="lb-close" aria-label="Close">&times;</button>
+    <button class="lb-prev" aria-label="Previous">&#8592;</button>
+    <button class="lb-next" aria-label="Next">&#8594;</button>
+    <div class="lb-img-wrap">
+        <img src="" alt="" id="lb-img">
+        <p id="lb-caption"></p>
+    </div>
+</div>
+
+<!-- Video Modal -->
+<div class="video-modal" id="video-modal" aria-modal="true" role="dialog" aria-label="YouTube Video Player">
+    <button class="vm-close" id="vm-close" aria-label="Close Video">&times;</button>
+    <div class="vm-player-wrap">
+        <div class="vm-iframe-container" id="vm-iframe-container"></div>
+    </div>
+</div>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
+
